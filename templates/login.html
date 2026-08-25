@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f9; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        .card { width: 350px; background: #fff; padding: 32px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,.12); text-align: center; }
+        input, button { width: 100%; padding: 12px; box-sizing: border-box; margin-top: 12px; border-radius: 7px; font-size: 14px; }
+        input { border: 1px solid #cbd5e1; }
+        button { border: none; background: #2563eb; color: #fff; cursor: pointer; font-weight: bold; }
+        .error { color: #b91c1c; margin-top: 12px; font-size: 13px; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h2>User Management Chatbot</h2>
+    <p>Enter an authorized email to continue.</p>
+    <form method="POST">
+        <input type="email" name="email" placeholder="Enter your email" required autocomplete="off">
+        <button type="submit">Login</button>
+    </form>
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+</div>
+</body>
+</html>
